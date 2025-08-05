@@ -1,0 +1,124 @@
+# Cave Flapper - Development Requirements
+# This file lists all dependencies and tools needed to build and run the project
+# Focused on macOS Silicon and WebAssembly deployment
+
+# =============================================================================
+# CORE DEVELOPMENT TOOLS
+# =============================================================================
+
+# Build System
+cmake>=3.28.0
+
+# C++ Compiler (macOS Silicon)
+# For macOS: Clang (included with Xcode)
+clang>=12.0.0
+
+# =============================================================================
+# SDL2 LIBRARIES
+# =============================================================================
+
+# Core SDL2
+SDL2>=2.28.0
+
+# SDL2 Extensions
+SDL2_image>=2.6.0      # Image loading (PNG support)
+SDL2_ttf>=2.20.0       # TrueType font rendering
+SDL2_mixer>=2.6.0      # Audio playback (OGG support)
+
+# =============================================================================
+# WEB ASSEMBLY BUILD TOOLS
+# =============================================================================
+
+# Emscripten SDK (for web builds)
+# Download from: https://emscripten.org/docs/getting_started/downloads.html
+# Version: 3.1.0 or later
+# Note: Emscripten includes its own LLVM/Clang compiler
+
+# =============================================================================
+# GAME DEVELOPMENT LIBRARIES
+# =============================================================================
+
+# TMXLite (Tiled Map Editor support)
+# Header-only library - included in project
+# Version: Latest from https://github.com/fallahn/tmxlite
+
+# =============================================================================
+# PLATFORM-SPECIFIC REQUIREMENTS
+# =============================================================================
+
+# macOS Silicon
+# - Xcode Command Line Tools
+# - Homebrew (for SDL2 installation): brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer
+# - CMake: brew install cmake
+
+# =============================================================================
+# DEVELOPMENT TOOLS (OPTIONAL)
+# =============================================================================
+
+# Version Control
+git>=2.30.0
+
+# Code Editor/IDE (recommended)
+# - Visual Studio Code with C++ extensions
+# - CLion
+# - Visual Studio (Windows)
+
+# Debugging Tools
+# - GDB (Linux/macOS)
+# - LLDB (macOS)
+# - Visual Studio Debugger (Windows)
+
+# =============================================================================
+# WEB DEPLOYMENT REQUIREMENTS
+# =============================================================================
+
+# Local Web Server (for testing web build)
+python>=3.8.0
+# OR
+nodejs>=14.0.0
+# OR
+php>=7.4.0
+
+# =============================================================================
+# MINIMUM SYSTEM REQUIREMENTS
+# =============================================================================
+
+# macOS Silicon Build
+# - Apple Silicon Mac (M1/M2/M3)
+# - macOS 11.0+ (Big Sur or later)
+# - RAM: 4 GB minimum, 8 GB recommended
+# - Storage: 100 MB free space
+
+# Web Build
+# - Modern web browser with WebAssembly support
+# - Chrome 57+, Firefox 52+, Safari 11+, Edge 16+
+
+# =============================================================================
+# INSTALLATION COMMANDS BY PLATFORM
+# =============================================================================
+
+# macOS Silicon (using Homebrew)
+# brew install cmake sdl2 sdl2_image sdl2_ttf sdl2_mixer
+
+# =============================================================================
+# VERSION COMPATIBILITY NOTES
+# =============================================================================
+
+# C++ Standard: C++17 or later required
+# SDL2: Version 2.28.0+ recommended for latest features
+# Emscripten: Version 3.1.0+ for WebAssembly support
+# CMake: Version 3.28.0+ for modern CMake features
+
+# =============================================================================
+# BUILD CONFIGURATION
+# =============================================================================
+
+# Desktop Build Flags
+# - C++17 standard
+# - Debug/Release configurations
+# - Platform-specific optimizations
+
+# Web Build Flags
+# - WebAssembly target
+# - Asset embedding
+# - JavaScript glue code generation 
